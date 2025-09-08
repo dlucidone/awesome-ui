@@ -52,7 +52,7 @@
     "@storybook/addon-info": "^5.3.18",
     "@storybook/addon-knobs": "^5.3.14",
     "@storybook/addon-notes": "^5.3.14",
-    "@storybook/html": "^5.3.14",
+    "@storybook/html": "^9.1.1",
     "@storybook/storybook-deployer": "^2.8.5",
     "@types/jest": "^25.2.1",
     "babel-loader": "^8.0.6",
